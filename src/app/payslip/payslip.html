@@ -1,0 +1,42 @@
+<div class="payslip-wrapper">
+
+  <h2 class="page-title">Pay Slip</h2>
+
+  <div *ngIf="isLoading" class="loading-text">
+    Loading payslip...
+  </div>
+
+  <div *ngIf="errorMessage" class="error-text">
+    {{ errorMessage }}
+  </div>
+
+  <div *ngIf="!isLoading && payslipDetails.length > 0" class="payslip-card">
+
+    <table class="payslip-table">
+      <thead>
+        <tr>
+          <th>Employee ID</th>
+          <th>Company Code</th>
+          <th>Cost Center</th>
+          <th>Wage Type</th>
+          <th>Working Hours</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let slip of payslipDetails">
+          <td>{{ slip.EmployeeId }}</td>
+          <td>{{ slip.CompanyCode }}</td>
+          <td>{{ slip.CostCenter }}</td>
+          <td>{{ slip.WageType }}</td>
+          <td>{{ slip.WorkingHours }}</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="download-row">
+      <button class="btn-download" (click)="downloadPDF()">Download Payslip PDF</button>
+    </div>
+
+  </div>
+
+</div>

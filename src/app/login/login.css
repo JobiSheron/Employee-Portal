@@ -1,0 +1,106 @@
+/* Full Page Background */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #0a4e92, #1976d2);
+}
+
+/* Centering the login box */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 1rem;
+}
+
+/* Login Card Styling */
+.login-box {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1d3557;
+  margin-bottom: 0.2rem;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #5a5a5a;
+  margin-bottom: 2rem;
+}
+
+/* Inputs */
+.input-group {
+  text-align: left;
+  margin-bottom: 1.4rem;
+}
+
+.input-group label {
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #34495e;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 6px;
+  border: 1.5px solid #b5c7d3;
+  background: #f8f9fa;
+  transition: border 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #1976d2;
+  outline: none;
+  background: #ffffff;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 0.85rem;
+  background: #1976d2;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #125ca4;
+}
+
+button:disabled {
+  background: #6fa8dc;
+  cursor: not-allowed;
+}
+
+/* Error Text */
+.error {
+  color: #d9534f;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Smooth Fade Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}

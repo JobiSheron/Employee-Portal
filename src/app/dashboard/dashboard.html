@@ -1,0 +1,23 @@
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>Employee Portal</h2>
+    </div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a routerLink="profile" routerLinkActive="active">Employee Profile</a></li>
+        <li><a routerLink="leave-request" routerLinkActive="active">Leave Request</a></li>
+        <li><a routerLink="payslip" routerLinkActive="active">Pay Slip</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button (click)="logout()">Logout</button>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+</div>

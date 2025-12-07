@@ -1,0 +1,81 @@
+.leave-wrapper {
+  padding: 2rem;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: #f0f4f8;
+  height: 100%;
+}
+
+/* Page Title */
+.leave-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1d3557;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid #1976d2;
+  display: inline-block;
+  padding-bottom: 0.4rem;
+}
+
+/* Loading & Error */
+.loading-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1d3557;
+}
+
+.error-text {
+  font-size: 1rem;
+  color: #d90429;
+  font-weight: 600;
+}
+
+/* Table Card Layout */
+.table-card {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  margin-top: 1rem;
+  animation: fadeIn 0.4s ease-in-out;
+  overflow-x: auto;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #1d3557;
+  color: #ffffff;
+}
+
+th, td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e1e7ef;
+  font-size: 0.95rem;
+}
+
+tbody tr {
+  transition: 0.3s;
+}
+
+tbody tr:hover {
+  background: #eef3f8;
+}
+
+/* Empty State */
+.empty-text {
+  font-size: 1.05rem;
+  color: #5a6b7a;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

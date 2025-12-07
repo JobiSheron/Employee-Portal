@@ -1,0 +1,39 @@
+<div class="login-container">
+  <div class="login-box">
+
+    <h2 class="title">Employee Portal</h2>
+    <p class="subtitle">Secure Login</p>
+
+    <form (ngSubmit)="login()">
+      <div class="input-group">
+        <label>Employee ID</label>
+        <input
+          type="text"
+          [(ngModel)]="employeeId"
+          name="employeeId"
+          placeholder="Enter Employee ID"
+          required
+        />
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input
+          type="password"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="Enter Password"
+          required
+        />
+      </div>
+
+      <button type="submit" [disabled]="isLoading">
+        <span *ngIf="!isLoading">Login</span>
+        <span *ngIf="isLoading">Authenticating...</span>
+      </button>
+
+      <p *ngIf="errorMsg" class="error">{{ errorMsg }}</p>
+    </form>
+
+  </div>
+</div>

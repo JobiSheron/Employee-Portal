@@ -1,0 +1,49 @@
+<div class="leave-wrapper">
+
+  <h2 class="leave-title">Leave Requests</h2>
+
+  <div *ngIf="loading()" class="loading-text">
+    Loading leave requests...
+  </div>
+
+  <div *ngIf="errorMessage()" class="error-text">
+    {{ errorMessage() }}
+  </div>
+
+  <div *ngIf="!loading() && leaveList().length > 0" class="card table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Employee ID</th>
+          <th>Category</th>
+          <th>Description</th>
+          <th>From</th>
+          <th>To</th>
+          <th>QType</th>
+          <th>QTime</th>
+          <th>QStart</th>
+          <th>QEnd</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let leave of leaveList()">
+          <td>{{ leave.EmployeeId }}</td>
+          <td>{{ leave.Category }}</td>
+          <td>{{ leave.Descrip || '-' }}</td>
+          <td>{{ leave.Sdate | date }}</td>
+          <td>{{ leave.Edate | date }}</td>
+          <td>{{ leave.Qtype }}</td>
+          <td>{{ leave.Qtime }}</td>
+          <td>{{ leave.Qstart | date }}</td>
+          <td>{{ leave.Qend | date }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div *ngIf="!loading() && leaveList().length === 0" class="empty-text">
+    No leave requests found.
+  </div>
+
+</div>

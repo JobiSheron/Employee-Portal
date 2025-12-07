@@ -1,0 +1,28 @@
+<div class="profile-wrapper">
+
+  <div *ngIf="loading" class="loading-message">
+    Loading Profile...
+  </div>
+
+  <div *ngIf="!loading && profile" class="profile-card">
+    <h2 class="profile-title">Employee Profile</h2>
+
+    <div class="profile-details">
+      <div class="detail-item"><span>Employee ID</span><strong>{{ profile.EmployeeId }}</strong></div>
+      <div class="detail-item"><span>First Name</span><strong>{{ profile.Fname }}</strong></div>
+      <div class="detail-item"><span>Last Name</span><strong>{{ profile.Lname }}</strong></div>
+      <div class="detail-item"><span>Gender</span><strong>{{ profile.Gender }}</strong></div>
+      <div class="detail-item"><span>Country</span><strong>{{ profile.Country }}</strong></div>
+      <div class="detail-item"><span>City</span><strong>{{ profile.City }}</strong></div>
+      <div class="detail-item"><span>State</span><strong>{{ profile.State }}</strong></div>
+      <div class="detail-item"><span>Job Title</span><strong>{{ profile.JobPosition }}</strong></div>
+      <div class="detail-item"><span>Cost Center</span><strong>{{ profile.CostCenter }}</strong></div>
+      <div class="detail-item"><span>Nationality</span><strong>{{ profile.Nationality }}</strong></div>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && errorMessage" class="error-message">
+    {{ errorMessage }}
+  </div>
+
+</div>
